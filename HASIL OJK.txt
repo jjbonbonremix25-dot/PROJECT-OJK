@@ -1,0 +1,35 @@
+jangka panjang
+gdp meningkat ihsd
+gdp tidak sama bi rate
+gsp naik inflasi gepui turun
+gdpnaik inflasi kurang
+ihsg dan inflasi perpengaruh signifikan terdp gdp
+jangka pendek
+jika ada guncangan gdp,gepui,birate,inflasi diturunkan
+beda dengan ihsg di  naikkan
+irf
+-ihsg
+gepuimguncang ihsg naik
+gi rate ihsg naik
+ihsg guncang tutun
+gdp naik
+- gepui
+gdp turun
+bi ratem inflasi ihsd naik
+-bi 
+gdp naik
+inflasi gepui bi naik
+ihsg turun
+
+fevd 
+gepui 90 gepui
+gepui 790 gdp
+bi rate 580 gepui
+bi rate 210 gdo
+bi 97 inflasi
+gdp 28 ihsg
+
+granger
+-inflasi penyebab ihsg dan gepui
+- gdp ihsg
+- bi ratw inflasi gepui
